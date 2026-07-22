@@ -1,16 +1,40 @@
-## Hi there 👋
+I'm Shikha Gupta 👋
 
-<!--
-**shikha-network-qa/shikha-network-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Senior QA Automation Engineer with 16+ years of experience in Software Testing, specializing in Python Automation, API Testing, UI Automation, PyATS, and Network Automation.
 
-Here are some ideas to get you started:
+### 🚀 Core Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- API Testing
+- UI Automation
+- PyATS
+- Network Automation
+- REST APIs
+- Jenkins
+- Git
+- Linux
+- SQL
+
+### 💼 Areas of Expertise
+
+- Test Automation Framework Development
+- API Automation
+- UI Automation
+- Network Automation
+- Enterprise Software Testing
+- CI/CD Integration
+- Agile Testing
+
+### 🌱 Currently Learning
+
+- AI-Assisted Test Automation
+- Playwright
+- Advanced Python Automation
+
+### 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/shikha-gupta-qa
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
