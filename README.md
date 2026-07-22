@@ -35,6 +35,13 @@ I am a Senior QA Automation Engineer with 16+ years of experience in Software Te
 
 - LinkedIn: www.linkedin.com/in/shikha-gupta-qa
 
+## 🚀 Currently Building
+
+- Python API Automation Framework
+- UI Automation Framework
+- PyATS Network Automation Framework
+- AI-Assisted Test Automation Projects
+
 ---
 
 ⭐ Thanks for visiting my GitHub profile!
